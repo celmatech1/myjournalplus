@@ -1449,16 +1449,15 @@ auth.onAuthStateChanged(async (u) => {
     window.adManager.refresh(userProfile);
   }
 
-  // After login/signup redirect with special loading
-  if (location.pathname.endsWith('login') || 
-      location.pathname.endsWith('signup') || 
-      location.pathname.endsWith('login') || 
-      location.pathname.endsWith('signup') || 
-      location.pathname === '/' || location.pathname.endsWith('index')) {
-    await showSpecialLoading(2800);
-    window.location.href = 'home';
-    return;
-  }
+// After login/signup redirect with special loading
+if (location.pathname.endsWith('login') || location.pathname.endsWith('signup') || location.pathname === '/' || location.pathname.endsWith('index')) {
+  await showSpecialLoading(2800);
+  const params = new URLSearchParams(window.location.search);
+  const nextRaw = (params.get('next') || '').replace(/^\/+/, '').replace(/\.html$/i, '').toLowerCase();
+  const allowed = ['payment', 'settings', 'mood', 'edit', 'preview', 'pin', 'home'];
+  window.location.href = allowed.includes(nextRaw) ? nextRaw : 'home';
+  return;
+}
 
   // Update brand once profile loads (watchUserDoc also updates)
   setTimeout(updatePremiumBrand, 600);
