@@ -1379,9 +1379,11 @@ auth.onAuthStateChanged(async (u) => {
       window.adManager.refresh(null);
     }
     const protectedPages = ['home','mood','settings','edit','preview','pin'];
-    if (protectedPages.some(p => location.pathname.endsWith(p) || location.pathname.endsWith(p + '.html'))) {
-      window.location.href = 'login';
-    }
+    const hit = protectedPages.find(p =>
+      location.pathname.endsWith(p) ||
+      location.pathname.endsWith(p + '.html'));
+    if (hit) {window.location.href = 'login?next=' + encodeURIComponent(hit);
+             }
     return;
   }
 
@@ -1448,7 +1450,11 @@ auth.onAuthStateChanged(async (u) => {
   }
 
   // After login/signup redirect with special loading
-  if (location.pathname.endsWith('login') || location.pathname.endsWith('signup') || location.pathname.endsWith('login') || location.pathname.endsWith('signup') || location.pathname === '/' || location.pathname.endsWith('index')) {
+  if (location.pathname.endsWith('login') || 
+      location.pathname.endsWith('signup') || 
+      location.pathname.endsWith('login') || 
+      location.pathname.endsWith('signup') || 
+      location.pathname === '/' || location.pathname.endsWith('index')) {
     await showSpecialLoading(2800);
     window.location.href = 'home';
     return;
