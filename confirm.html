@@ -1,0 +1,1726 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>MyJournal+ — Premium Confirmation & Support</title>
+
+  <meta
+    name="description"
+    content="MyJournal+ Premium payment confirmation and support. Get help with Premium activation, successful payments, payment difficulties, or alternative payment methods."
+  >
+
+  <meta name="theme-color" content="#7b6cff">
+  <meta name="robots" content="noindex,follow">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="canonical" href="https://myjournalplus.com/confirm">
+
+  <style>
+    :root {
+      --purple: #7b6cff;
+      --purple-dark: #5b50e6;
+      --cyan: #4dd3ff;
+      --green: #3ddc97;
+      --yellow: #f5c451;
+      --red: #ff6b81;
+
+      --bg:
+        radial-gradient(
+          circle at 15% 10%,
+          rgba(123, 108, 255, .16),
+          transparent 34%
+        ),
+        radial-gradient(
+          circle at 85% 80%,
+          rgba(77, 211, 255, .10),
+          transparent 35%
+        ),
+        linear-gradient(
+          180deg,
+          #050b1b 0%,
+          #071329 52%,
+          #040a18 100%
+        );
+
+      --card: rgba(255,255,255,.055);
+      --card-hover: rgba(255,255,255,.075);
+      --border: rgba(255,255,255,.09);
+
+      --text: #f5f7ff;
+      --muted: rgba(230,238,255,.68);
+      --muted-2: rgba(230,238,255,.48);
+
+      --shadow:
+        0 25px 80px rgba(0,0,0,.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+
+      font-family:
+        Inter,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+      color: var(--text);
+      background: var(--bg);
+
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* =========================================================
+       HEADER
+    ========================================================= */
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+
+      width: 100%;
+
+      padding: 13px 20px;
+
+      background: rgba(4,10,24,.72);
+
+      border-bottom:
+        1px solid rgba(255,255,255,.07);
+
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .header-inner {
+      width: min(1080px, 100%);
+      margin: auto;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 40px;
+      height: 40px;
+
+      border-radius: 11px;
+
+      object-fit: cover;
+
+      box-shadow:
+        0 8px 25px rgba(123,108,255,.25);
+    }
+
+    .brand-name {
+      display: block;
+
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .brand-tagline {
+      display: block;
+
+      margin-top: 1px;
+
+      color: var(--muted-2);
+
+      font-size: 11px;
+    }
+
+    .home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+
+      min-height: 40px;
+
+      padding: 0 14px;
+
+      border-radius: 11px;
+
+      color: var(--muted);
+
+      text-decoration: none;
+
+      font-size: 13px;
+      font-weight: 700;
+
+      border:
+        1px solid rgba(255,255,255,.08);
+
+      background:
+        rgba(255,255,255,.035);
+
+      transition:
+        .2s ease;
+    }
+
+    .home-btn:hover {
+      color: white;
+
+      background:
+        rgba(255,255,255,.08);
+
+      transform:
+        translateY(-1px);
+    }
+
+    /* =========================================================
+       MAIN
+    ========================================================= */
+
+    .page {
+      width: min(1080px, calc(100% - 30px));
+
+      margin: auto;
+
+      padding:
+        54px 0 70px;
+    }
+
+    /* =========================================================
+       HERO
+    ========================================================= */
+
+    .hero {
+      max-width: 760px;
+
+      margin:
+        0 auto 35px;
+
+      text-align: center;
+
+      animation:
+        fadeUp .65s ease both;
+    }
+
+    .premium-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+
+      padding:
+        8px 14px;
+
+      border-radius: 999px;
+
+      background:
+        linear-gradient(
+          135deg,
+          rgba(123,108,255,.18),
+          rgba(77,211,255,.10)
+        );
+
+      border:
+        1px solid rgba(123,108,255,.28);
+
+      color: #c9c3ff;
+
+      font-size: 11px;
+      font-weight: 800;
+
+      letter-spacing: 1px;
+
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin:
+        18px 0 14px;
+
+      font-size:
+        clamp(2.1rem, 6vw, 4rem);
+
+      line-height: 1.05;
+
+      letter-spacing: -1.8px;
+    }
+
+    .gradient {
+      background:
+        linear-gradient(
+          90deg,
+          #8d80ff,
+          #4dd3ff,
+          #c084fc
+        );
+
+      -webkit-background-clip: text;
+      background-clip: text;
+
+      color: transparent;
+    }
+
+    .hero p {
+      max-width: 650px;
+
+      margin: auto;
+
+      color: var(--muted);
+
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    /* =========================================================
+       PRIMARY NOTICE
+    ========================================================= */
+
+    .activation-card {
+      position: relative;
+
+      overflow: hidden;
+
+      padding: 25px;
+
+      border-radius: 25px;
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(123,108,255,.13),
+          rgba(77,211,255,.055)
+        );
+
+      border:
+        1px solid rgba(123,108,255,.24);
+
+      box-shadow:
+        var(--shadow);
+
+      margin-bottom: 20px;
+
+      animation:
+        fadeUp .65s .08s ease both;
+    }
+
+    .activation-card::before {
+      content: "";
+
+      position: absolute;
+
+      width: 220px;
+      height: 220px;
+
+      right: -100px;
+      top: -120px;
+
+      border-radius: 50%;
+
+      background:
+        rgba(123,108,255,.12);
+
+      filter: blur(10px);
+
+      pointer-events: none;
+    }
+
+    .activation-content {
+      position: relative;
+      z-index: 1;
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 18px;
+    }
+
+    .activation-icon {
+      flex:
+        0 0 58px;
+
+      width: 58px;
+      height: 58px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 17px;
+
+      background:
+        linear-gradient(
+          135deg,
+          var(--purple),
+          var(--cyan)
+        );
+
+      color: #071329;
+
+      font-size: 26px;
+
+      box-shadow:
+        0 12px 30px rgba(123,108,255,.25);
+    }
+
+    .activation-card h2 {
+      margin: 0 0 4px;
+
+      font-size: 20px;
+    }
+
+    .activation-card p {
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 14px;
+    }
+
+    /* =========================================================
+       GRID
+    ========================================================= */
+
+    .support-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: 18px;
+
+      margin-bottom: 18px;
+    }
+
+    .card {
+      padding: 22px;
+
+      border-radius: 20px;
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(255,255,255,.065),
+          rgba(255,255,255,.025)
+        );
+
+      border:
+        1px solid var(--border);
+
+      box-shadow:
+        0 15px 45px rgba(0,0,0,.18);
+
+      transition:
+        transform .2s ease,
+        background .2s ease,
+        border-color .2s ease;
+    }
+
+    .card:hover {
+      transform:
+        translateY(-2px);
+
+      background:
+        var(--card-hover);
+
+      border-color:
+        rgba(123,108,255,.22);
+    }
+
+    .card-icon {
+      width: 42px;
+      height: 42px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 13px;
+
+      margin-bottom: 13px;
+
+      background:
+        rgba(123,108,255,.12);
+
+      border:
+        1px solid rgba(123,108,255,.18);
+
+      font-size: 19px;
+    }
+
+    .card h3 {
+      margin:
+        0 0 7px;
+
+      font-size: 17px;
+    }
+
+    .card p {
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 13px;
+
+      line-height: 1.65;
+    }
+
+    /* =========================================================
+       SUCCESS / PAYMENT HELP
+    ========================================================= */
+
+    .success-card {
+      border-color:
+        rgba(61,220,151,.18);
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(61,220,151,.07),
+          rgba(255,255,255,.025)
+        );
+    }
+
+    .success-card .card-icon {
+      background:
+        rgba(61,220,151,.12);
+
+      border-color:
+        rgba(61,220,151,.2);
+    }
+
+    .problem-card {
+      border-color:
+        rgba(245,196,81,.18);
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(245,196,81,.06),
+          rgba(255,255,255,.025)
+        );
+    }
+
+    .problem-card .card-icon {
+      background:
+        rgba(245,196,81,.11);
+
+      border-color:
+        rgba(245,196,81,.18);
+    }
+
+    /* =========================================================
+       STEPS
+    ========================================================= */
+
+    .steps-card {
+      margin-bottom: 18px;
+    }
+
+    .section-heading {
+      margin-bottom: 18px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 5px;
+
+      font-size: 20px;
+    }
+
+    .section-heading p {
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 13px;
+    }
+
+    .steps {
+      display: grid;
+
+      grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+      gap: 12px;
+    }
+
+    .step {
+      position: relative;
+
+      padding: 17px;
+
+      border-radius: 15px;
+
+      background:
+        rgba(0,0,0,.16);
+
+      border:
+        1px solid rgba(255,255,255,.06);
+    }
+
+    .step-number {
+      width: 30px;
+      height: 30px;
+
+      display: grid;
+      place-items: center;
+
+      margin-bottom: 11px;
+
+      border-radius: 10px;
+
+      background:
+        linear-gradient(
+          135deg,
+          rgba(123,108,255,.22),
+          rgba(77,211,255,.13)
+        );
+
+      color:
+        #c9c3ff;
+
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .step strong {
+      display: block;
+
+      margin-bottom: 4px;
+
+      font-size: 14px;
+    }
+
+    .step span {
+      display: block;
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+      line-height: 1.55;
+    }
+
+    /* =========================================================
+       CONTACT
+    ========================================================= */
+
+    .contact-card {
+      position: relative;
+
+      overflow: hidden;
+
+      margin-bottom: 18px;
+
+      padding: 25px;
+
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(123,108,255,.10),
+          rgba(77,211,255,.045)
+        );
+
+      border:
+        1px solid rgba(123,108,255,.18);
+    }
+
+    .contact-header {
+      text-align: center;
+
+      margin-bottom: 20px;
+    }
+
+    .contact-header h2 {
+      margin:
+        0 0 7px;
+
+      font-size: 21px;
+    }
+
+    .contact-header p {
+      max-width: 620px;
+
+      margin: auto;
+
+      color: var(--muted);
+
+      font-size: 13px;
+    }
+
+    .contact-methods {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: 12px;
+    }
+
+    .contact-method {
+      display: flex;
+
+      align-items: center;
+
+      gap: 13px;
+
+      padding: 16px;
+
+      border-radius: 15px;
+
+      text-decoration: none;
+
+      background:
+        rgba(0,0,0,.16);
+
+      border:
+        1px solid rgba(255,255,255,.07);
+
+      transition:
+        .2s ease;
+    }
+
+    .contact-method:hover {
+      transform:
+        translateY(-2px);
+
+      border-color:
+        rgba(123,108,255,.3);
+
+      background:
+        rgba(123,108,255,.09);
+    }
+
+    .contact-method-icon {
+      width: 43px;
+      height: 43px;
+
+      flex: 0 0 43px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 12px;
+
+      background:
+        rgba(123,108,255,.13);
+
+      font-size: 19px;
+    }
+
+    .contact-method strong {
+      display: block;
+
+      margin-bottom: 2px;
+
+      font-size: 13px;
+    }
+
+    .contact-method span {
+      display: block;
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+      word-break: break-word;
+    }
+
+    /* =========================================================
+       PAYMENT METHODS
+    ========================================================= */
+
+    .alternative-card {
+      margin-bottom: 18px;
+    }
+
+    .alternative-box {
+      display: flex;
+
+      align-items: flex-start;
+
+      gap: 13px;
+
+      padding: 15px;
+
+      border-radius: 14px;
+
+      background:
+        rgba(255,255,255,.035);
+
+      border:
+        1px solid rgba(255,255,255,.06);
+    }
+
+    .alternative-box + .alternative-box {
+      margin-top: 10px;
+    }
+
+    .alternative-box-icon {
+      font-size: 19px;
+      line-height: 1;
+    }
+
+    .alternative-box strong {
+      display: block;
+
+      margin-bottom: 3px;
+
+      font-size: 13px;
+    }
+
+    .alternative-box p {
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+      line-height: 1.55;
+    }
+
+    /* =========================================================
+       FAQ
+    ========================================================= */
+
+    .faq {
+      margin-bottom: 18px;
+    }
+
+    .faq-item {
+      border:
+        1px solid rgba(255,255,255,.07);
+
+      border-radius: 14px;
+
+      background:
+        rgba(255,255,255,.025);
+
+      overflow: hidden;
+    }
+
+    .faq-item + .faq-item {
+      margin-top: 9px;
+    }
+
+    .faq-question {
+      width: 100%;
+
+      padding: 15px;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 15px;
+
+      border: 0;
+
+      background: transparent;
+
+      color: var(--text);
+
+      text-align: left;
+
+      cursor: pointer;
+
+      font: inherit;
+
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .faq-question span:last-child {
+      color:
+        var(--muted);
+
+      font-size: 18px;
+
+      transition:
+        transform .2s ease;
+    }
+
+    .faq-answer {
+      display: none;
+
+      padding:
+        0 15px 15px;
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+      line-height: 1.65;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .faq-item.open .faq-question span:last-child {
+      transform:
+        rotate(45deg);
+    }
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    footer {
+      text-align: center;
+
+      padding:
+        5px 0 10px;
+
+      color:
+        var(--muted-2);
+
+      font-size: 11px;
+    }
+
+    footer a {
+      color:
+        var(--muted);
+
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: white;
+    }
+
+    /* =========================================================
+       ANIMATION
+    ========================================================= */
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform:
+          translateY(18px);
+      }
+
+      to {
+        opacity: 1;
+        transform:
+          translateY(0);
+      }
+    }
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+    @media (max-width: 760px) {
+
+      .support-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-methods {
+        grid-template-columns: 1fr;
+      }
+
+      .activation-content {
+        align-items: flex-start;
+      }
+
+      .page {
+        padding-top: 35px;
+      }
+    }
+
+    @media (max-width: 480px) {
+
+      .page {
+        width:
+          calc(100% - 18px);
+      }
+
+      .site-header {
+        padding:
+          11px 12px;
+      }
+
+      .brand-tagline {
+        display: none;
+      }
+
+      .home-btn {
+        padding:
+          0 11px;
+      }
+
+      .hero h1 {
+        font-size: 2.15rem;
+      }
+
+      .hero p {
+        font-size: 13px;
+      }
+
+      .activation-card,
+      .contact-card,
+      .card {
+        padding: 17px;
+      }
+
+      .activation-content {
+        flex-direction: column;
+      }
+
+      .activation-icon {
+        width: 50px;
+        height: 50px;
+        flex-basis: 50px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =======================================================
+       HEADER
+  ======================================================== -->
+
+  <header class="site-header">
+    <div class="header-inner">
+
+      <a href="home" class="brand">
+
+        <img
+          src="logo.png"
+          alt="MyJournal+ logo"
+          onerror="this.style.display='none'"
+        >
+
+        <div>
+          <span class="brand-name">MyJournal+</span>
+          <span class="brand-tagline">
+            Reflect · Track · Grow
+          </span>
+        </div>
+
+      </a>
+
+      <a href="home.html" class="home-btn">
+        ← Back to app
+      </a>
+
+    </div>
+  </header>
+
+
+  <!-- =======================================================
+       MAIN
+  ======================================================== -->
+
+  <main class="page">
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+      <span class="premium-badge">
+        ✦ MyJournal+ Premium Support
+      </span>
+
+      <h1>
+        Payment
+        <span class="gradient">
+          Confirmation
+        </span>
+      </h1>
+
+      <p>
+        Already made a Premium payment, experiencing a payment
+        problem, or looking for another way to pay?
+        We can help you get your MyJournal+ Premium access
+        activated.
+      </p>
+
+    </section>
+
+
+    <!-- PRIMARY ACTIVATION MESSAGE -->
+
+    <section class="activation-card">
+
+      <div class="activation-content">
+
+        <div class="activation-icon">
+          ✓
+        </div>
+
+        <div>
+
+          <h2>
+            Paid successfully but Premium isn't active?
+          </h2>
+
+          <p>
+            Please contact MyJournal+ Admin. Send your account
+            email and, if available, your payment reference or
+            transaction confirmation. Admin can verify the
+            payment and activate Premium on your account.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PAYMENT STATUS CARDS -->
+
+    <section class="support-grid">
+
+      <article class="card success-card">
+
+        <div class="card-icon">
+          ✓
+        </div>
+
+        <h3>
+          I already paid
+        </h3>
+
+        <p>
+          If your payment was successful but your Premium
+          features are still locked, contact Admin for
+          verification and activation. Include the email
+          address connected to your MyJournal+ account and
+          your payment reference if you have one.
+        </p>
+
+      </article>
+
+
+      <article class="card problem-card">
+
+        <div class="card-icon">
+          !
+        </div>
+
+        <h3>
+          My payment didn't work
+        </h3>
+
+        <p>
+          If you experienced an error, failed transaction,
+          cancelled payment, or another payment problem,
+          contact Admin. We can help you understand what
+          happened and guide you through the available options.
+        </p>
+
+      </article>
+
+
+      <article class="card">
+
+        <div class="card-icon">
+          ?
+        </div>
+
+        <h3>
+          My preferred payment method isn't available
+        </h3>
+
+        <p>
+          Tell Admin which payment method you would prefer.
+          If it can be supported, Admin can provide the
+          appropriate arrangement or instructions.
+        </p>
+
+      </article>
+
+
+      <article class="card">
+
+        <div class="card-icon">
+          🔐
+        </div>
+
+        <h3>
+          Premium activation
+        </h3>
+
+        <p>
+          Premium activation may require payment verification.
+          Do not send your PIN, password, card PIN, or other
+          sensitive security credentials to anyone.
+        </p>
+
+      </article>
+
+    </section>
+
+
+    <!-- WHAT TO SEND -->
+
+    <section class="card steps-card">
+
+      <div class="section-heading">
+
+        <h2>
+          What should I send to Admin?
+        </h2>
+
+        <p>
+          Providing these details helps us identify your
+          account and verify your payment faster.
+        </p>
+
+      </div>
+
+
+      <div class="steps">
+
+        <div class="step">
+
+          <div class="step-number">
+            01
+          </div>
+
+          <strong>
+            MyJournal+ account email
+          </strong>
+
+          <span>
+            Send the email address you use to sign in to
+            MyJournal+.
+          </span>
+
+        </div>
+
+
+        <div class="step">
+
+          <div class="step-number">
+            02
+          </div>
+
+          <strong>
+            Payment information
+          </strong>
+
+          <span>
+            If available, send the transaction/reference
+            number, payment date, amount, or confirmation
+            screenshot.
+          </span>
+
+        </div>
+
+
+        <div class="step">
+
+          <div class="step-number">
+            03
+          </div>
+
+          <strong>
+            Explain the problem
+          </strong>
+
+          <span>
+            Tell us whether the payment succeeded, failed,
+            is pending, or whether you need another payment
+            method.
+          </span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact-card">
+
+      <div class="contact-header">
+
+        <h2>
+          Contact MyJournal+ Admin
+        </h2>
+
+        <p>
+          Use either option below for Premium activation,
+          payment assistance, transaction verification, or
+          requests for another payment method.
+        </p>
+
+      </div>
+
+
+      <div class="contact-methods">
+
+        <a
+          class="contact-method"
+          href="mailto:support@myjournalplus.com?subject=MyJournal%2B%20Premium%20Payment%20Support"
+        >
+
+          <div class="contact-method-icon">
+            ✉️
+          </div>
+
+          <div>
+
+            <strong>
+              Email Support
+            </strong>
+
+            <span>
+              support@myjournalplus.com
+            </span>
+
+          </div>
+
+        </a>
+
+
+        <a
+          class="contact-method"
+          href="https://wa.me/265896144664?text=Hello%20MyJournal%2B%20Admin%2C%20I%20need%20help%20with%20Premium%20payment%20or%20activation."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+
+          <div class="contact-method-icon">
+            💬
+          </div>
+
+          <div>
+
+            <strong>
+              WhatsApp Support
+            </strong>
+
+            <span>
+              +265 89 614 4664
+            </span>
+
+          </div>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- ALTERNATIVE PAYMENT -->
+
+    <section class="card alternative-card">
+
+      <div class="section-heading">
+
+        <h2>
+          Need another way to pay?
+        </h2>
+
+        <p>
+          If your preferred payment method isn't available,
+          contact Admin instead of trying to use an unsupported
+          payment route.
+        </p>
+
+      </div>
+
+
+      <div class="alternative-box">
+
+        <div class="alternative-box-icon">
+          💳
+        </div>
+
+        <div>
+
+          <strong>
+            PayPal or card payment
+          </strong>
+
+          <p>
+            If you have completed a PayPal/card payment and
+            Premium has not activated, contact Admin with
+            your account and payment details for verification.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="alternative-box">
+
+        <div class="alternative-box-icon">
+          📱
+        </div>
+
+        <div>
+
+          <strong>
+            PayChangu payment
+          </strong>
+
+          <p>
+            If your PayChangu payment was successful but
+            Premium remains locked, contact Admin and provide
+            your transaction/reference details if available.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="alternative-box">
+
+        <div class="alternative-box-icon">
+          🌐
+        </div>
+
+        <div>
+
+          <strong>
+            Another payment method
+          </strong>
+
+          <p>
+            Don't see the payment option you prefer?
+            Contact Admin and tell us which method you would
+            like to use. We will let you know whether an
+            alternative arrangement is available.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+
+    <section class="card faq">
+
+      <div class="section-heading">
+
+        <h2>
+          Frequently asked questions
+        </h2>
+
+        <p>
+          Quick answers about Premium payment and activation.
+        </p>
+
+      </div>
+
+
+      <div class="faq-item">
+
+        <button class="faq-question" type="button">
+
+          <span>
+            I paid successfully. Why don't I have Premium?
+          </span>
+
+          <span>
+            +
+          </span>
+
+        </button>
+
+        <div class="faq-answer">
+
+          Your payment may need to be verified before the
+          Premium status is updated. Contact Admin with the
+          email connected to your MyJournal+ account and your
+          payment reference or confirmation if available.
+
+        </div>
+
+      </div>
+
+
+      <div class="faq-item">
+
+        <button class="faq-question" type="button">
+
+          <span>
+            What if my payment failed?
+          </span>
+
+          <span>
+            +
+          </span>
+
+        </button>
+
+        <div class="faq-answer">
+
+          Contact Admin and describe the problem you
+          experienced. If possible, include the date, amount,
+          payment method, and any transaction reference shown
+          by the payment provider.
+
+        </div>
+
+      </div>
+
+
+      <div class="faq-item">
+
+        <button class="faq-question" type="button">
+
+          <span>
+            Can I use a payment method that isn't shown?
+          </span>
+
+          <span>
+            +
+          </span>
+
+        </button>
+
+        <div class="faq-answer">
+
+          Yes, you can contact Admin and request your preferred
+          payment method. Admin can tell you whether that
+          method can be supported and provide the appropriate
+          instructions if available.
+
+        </div>
+
+      </div>
+
+
+      <div class="faq-item">
+
+        <button class="faq-question" type="button">
+
+          <span>
+            What information should I never send?
+          </span>
+
+          <span>
+            +
+          </span>
+
+        </button>
+
+        <div class="faq-answer">
+
+          Never send your MyJournal+ password, mobile-money PIN,
+          card PIN, banking password, authentication codes, or
+          other private security credentials. Payment
+          verification should only require appropriate
+          transaction/account information.
+
+        </div>
+
+      </div>
+
+
+      <div class="faq-item">
+
+        <button class="faq-question" type="button">
+
+          <span>
+            How do I contact MyJournal+ Admin?
+          </span>
+
+          <span>
+            +
+          </span>
+
+        </button>
+
+        <div class="faq-answer">
+
+          Email support@myjournalplus.com or contact MyJournal+
+          through WhatsApp at +265 89 614 4664.
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FINAL CTA -->
+
+    <section
+      class="activation-card"
+      style="text-align:center;"
+    >
+
+      <div style="position:relative;z-index:1;">
+
+        <div
+          style="
+            font-size:30px;
+            margin-bottom:8px;
+          "
+        >
+          ✦
+        </div>
+
+        <h2>
+          Need Premium activated?
+        </h2>
+
+        <p style="max-width:620px;margin:0 auto 18px;">
+          Contact Admin with your MyJournal+ account email
+          and payment information. We'll use the information
+          provided to verify the payment and assist with
+          Premium activation.
+        </p>
+
+        <div
+          style="
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:10px;
+          "
+        >
+
+          <a
+            href="mailto:support@myjournalplus.com?subject=MyJournal%2B%20Premium%20Activation"
+            style="
+              display:inline-flex;
+              align-items:center;
+              justify-content:center;
+              min-height:44px;
+              padding:0 18px;
+              border-radius:12px;
+              text-decoration:none;
+              font-size:13px;
+              font-weight:800;
+              color:#071329;
+              background:linear-gradient(135deg,#7b6cff,#4dd3ff);
+            "
+          >
+            ✉️ Email Admin
+          </a>
+
+
+          <a
+            href="https://wa.me/265896144664?text=Hello%20MyJournal%2B%20Admin%2C%20I%20need%20Premium%20payment%20assistance."
+            target="_blank"
+            rel="noopener noreferrer"
+            style="
+              display:inline-flex;
+              align-items:center;
+              justify-content:center;
+              min-height:44px;
+              padding:0 18px;
+              border-radius:12px;
+              text-decoration:none;
+              font-size:13px;
+              font-weight:800;
+              color:#f5f7ff;
+              background:rgba(255,255,255,.07);
+              border:1px solid rgba(255,255,255,.1);
+            "
+          >
+            💬 WhatsApp Admin
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =======================================================
+       FOOTER
+  ======================================================== -->
+
+  <footer>
+
+    <div>
+      <a href="about">About</a>
+      ·
+      <a href="terms">Terms</a>
+      ·
+      <a href="privacy">Privacy</a>
+    </div>
+
+    <div style="margin-top:6px;">
+      <a href="/updates">
+        Download MyJournal+ Android App
+      </a>
+    </div>
+
+    <div style="margin-top:7px;">
+      © <span class="auto-year">2026</span> Celma Tech Foundation · MyJournal+
+    </div>
+
+  </footer>
+
+
+  <!-- =======================================================
+       FAQ JAVASCRIPT
+       No payment processing is performed here.
+  ======================================================== -->
+
+  <script>
+    document.querySelectorAll(".faq-question").forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        const item = button.closest(".faq-item");
+
+        item.classList.toggle("open");
+
+      });
+
+    });
+  </script>
+
+  <script src="js/auto-year.js" defer></script>
+</body>
+</html>

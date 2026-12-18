@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <script src="/theme-bootstrap.js"></script>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    <!-- Canonical -->
+    
+
+    <!-- Open Graph -->
+    
+    
+    
+    
+    
+    
+    
+
+    <!-- Twitter -->
+    
+    
+    
+    
+
+    <!-- Theme -->
+    <meta name="theme-color"
+          content="#7b6cff">
+
+    <!-- PWA -->
+
+    <!-- Favicons -->
+    <link rel="icon"
+          type="image/svg+xml"
+          href="/favicon.svg?v=20260525">
+
+    <link rel="icon"
+          type="image/png"
+          sizes="96x96"
+          href="/favicon-96x96.png?v=20260525">
+
+    <link rel="shortcut icon"
+          href="/favicon.ico?v=20260525">
+
+    <link rel="apple-touch-icon"
+          sizes="180x180"
+          href="/apple-touch-icon.png?v=20260525">
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet"
+          href="styles.css">
+
+    <!-- Google Site Verification -->
+    <meta name="google-site-verification"
+          content="jb0wFC5mJ_tGoxbxcw6LlrYfwIC7tRzDNaj4ddNo83Q">
+
+    <!-- Google Analytics -->
+    <script async
+            src="https://www.googletagmanager.com/gtag/js?id=G-7PCCRP91YV">
+    </script>
+
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+        gtag('config', 'G-7PCCRP91YV');
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function(w,d,s,l,i) {
+            w[l] = w[l] || [];
+
+            w[l].push({
+                'gtm.start': new Date().getTime(),
+                event: 'gtm.js'
+            });
+
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer'
+                    ? '&l=' + l
+                    : '';
+
+            j.async = true;
+
+            j.src =
+                'https://www.googletagmanager.com/gtm.js?id='
+                + i + dl;
+
+            f.parentNode.insertBefore(j,f);
+
+        })(window,document,'script','dataLayer','GTM-KT6GJ8Z3');
+    </script>
+
+   
+    <style>
+
+        /* =====================================================
+           MYJOURNAL+ ABOUT PAGE
+           Professional responsive presentation layer
+        ===================================================== */
+
+        .about-page {
+            min-height: 100vh;
+            padding: 40px 18px 25px;
+        }
+
+        .about-wrapper {
+            width: min(1050px, 100%);
+            margin: 0 auto;
+        }
+
+        /* -----------------------------
+           HERO
+        ----------------------------- */
+
+        .about-hero {
+            text-align: center;
+            margin-bottom: 28px;
+            animation: fadeUp .7s ease;
+        }
+
+        .about-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 15px;
+            border-radius: 999px;
+
+            background: rgba(123,108,255,.12);
+            border: 1px solid rgba(123,108,255,.25);
+
+            color: var(--accent-2, #a99fff);
+            font-size: .82rem;
+            font-weight: 700;
+            letter-spacing: .4px;
+        }
+
+        .about-logo {
+            margin: 18px 0 8px;
+
+            font-size: clamp(2.4rem, 7vw, 4.8rem);
+            font-weight: 900;
+            letter-spacing: -2px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ffffff,
+                    #a99fff,
+                    #54e6ff
+                );
+
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .about-tagline {
+            max-width: 700px;
+            margin: 0 auto;
+
+            color: var(--text-muted, #9ca3af);
+            font-size: clamp(1rem, 2vw, 1.15rem);
+            line-height: 1.7;
+        }
+
+        /* -----------------------------
+           MAIN CARD
+        ----------------------------- */
+
+        .about-card {
+            position: relative;
+            overflow: hidden;
+
+            padding: clamp(22px, 5vw, 45px);
+
+            border-radius: 28px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,.075),
+                    rgba(255,255,255,.025)
+                );
+
+            border: 1px solid rgba(255,255,255,.10);
+
+            box-shadow:
+                0 25px 70px rgba(0,0,0,.30),
+                inset 0 1px 0 rgba(255,255,255,.08);
+
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+
+            animation: fadeUp .8s ease;
+        }
+
+        .about-card::before {
+            content: "";
+
+            position: absolute;
+            width: 280px;
+            height: 280px;
+
+            top: -150px;
+            right: -100px;
+
+            background: #7b6cff;
+            opacity: .10;
+
+            filter: blur(80px);
+            border-radius: 50%;
+
+            pointer-events: none;
+        }
+
+        .about-section {
+            position: relative;
+            z-index: 1;
+            margin-bottom: 42px;
+        }
+
+        .about-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-label {
+            display: inline-block;
+
+            margin-bottom: 10px;
+
+            color: var(--accent-2, #a99fff);
+
+            font-size: .78rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+        }
+
+        .about-section h2 {
+            margin: 0 0 14px;
+
+            font-size: clamp(1.6rem, 4vw, 2.2rem);
+            line-height: 1.2;
+        }
+
+        .about-section h3 {
+            margin: 0 0 10px;
+            font-size: 1.15rem;
+        }
+
+        .about-section p {
+            margin: 0;
+
+            color: var(--text-muted, #a6adbb);
+            line-height: 1.8;
+        }
+
+        /* -----------------------------
+           FEATURE GRID
+        ----------------------------- */
+
+        .feature-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
+
+            gap: 16px;
+
+            margin-top: 24px;
+        }
+
+        .feature-card {
+            position: relative;
+
+            padding: 22px;
+
+            border-radius: 20px;
+
+            background:
+                rgba(255,255,255,.035);
+
+            border: 1px solid rgba(255,255,255,.075);
+
+            transition:
+                transform .25s ease,
+                border-color .25s ease,
+                background .25s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+
+            border-color:
+                rgba(123,108,255,.35);
+
+            background:
+                rgba(123,108,255,.07);
+        }
+
+        .feature-icon {
+            width: 45px;
+            height: 45px;
+
+            display: grid;
+            place-items: center;
+
+            margin-bottom: 15px;
+
+            border-radius: 14px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(123,108,255,.20),
+                    rgba(84,230,255,.10)
+                );
+
+            border: 1px solid
+                rgba(123,108,255,.20);
+
+            font-size: 1.3rem;
+        }
+
+        .feature-card h3 {
+            color: var(--text, #fff);
+        }
+
+        .feature-card p {
+            font-size: .92rem;
+            line-height: 1.65;
+        }
+
+        /* -----------------------------
+           PRIVACY PANEL
+        ----------------------------- */
+
+        .privacy-panel {
+            padding: 25px;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(123,108,255,.10),
+                    rgba(84,230,255,.045)
+                );
+
+            border:
+                1px solid rgba(123,108,255,.20);
+        }
+
+        .privacy-panel strong {
+            color: #fff;
+        }
+
+        /* -----------------------------
+           CONTACT
+        ----------------------------- */
+
+        .contact-panel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+
+            padding: 24px;
+
+            border-radius: 20px;
+
+            background:
+                rgba(255,255,255,.035);
+
+            border:
+                1px solid rgba(255,255,255,.08);
+        }
+
+        .contact-email {
+            color: var(--accent-2, #a99fff);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .contact-email:hover {
+            text-decoration: underline;
+        }
+
+        /* -----------------------------
+           BUTTONS
+        ----------------------------- */
+
+        .about-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+
+            margin-top: 25px;
+        }
+
+        .about-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            min-height: 46px;
+            padding: 0 20px;
+
+            border-radius: 13px;
+
+            text-decoration: none;
+
+            font-weight: 700;
+            font-size: .92rem;
+
+            transition:
+                transform .2s ease,
+                box-shadow .2s ease;
+        }
+
+        .about-btn-primary {
+            color: #fff;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #7b6cff,
+                    #5c52e8
+                );
+
+            box-shadow:
+                0 8px 25px
+                rgba(123,108,255,.25);
+        }
+
+        .about-btn-secondary {
+            color: var(--text, #fff);
+
+            background:
+                rgba(255,255,255,.06);
+
+            border:
+                1px solid rgba(255,255,255,.10);
+        }
+
+        .about-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        /* -----------------------------
+           FOOTER
+        ----------------------------- */
+
+        .about-footer {
+            text-align: center;
+            padding: 25px 10px 10px;
+
+            color: var(--text-muted, #8f96a5);
+
+            font-size: .82rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 9px;
+
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: inherit;
+            text-decoration: none;
+            transition: color .2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-2, #a99fff);
+        }
+
+        /* -----------------------------
+           ANIMATION
+        ----------------------------- */
+
+        @keyframes fadeUp {
+
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* -----------------------------
+           RESPONSIVE
+        ----------------------------- */
+
+        @media (max-width: 700px) {
+
+            .about-page {
+                padding:
+                    25px 12px 20px;
+            }
+
+            .about-card {
+                border-radius: 22px;
+                padding: 22px 17px;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-panel {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .about-actions {
+                flex-direction: column;
+            }
+
+            .about-btn {
+                width: 100%;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .about-hero,
+            .about-card {
+                animation: none;
+            }
+
+            .feature-card,
+            .about-btn {
+                transition: none;
+            }
+        }
+
+    
+/* Shared MyJournal+ site footer */
+.mj-site-footer { margin-top: 3rem; padding: 2.5rem 1rem 2rem; border-top: 1px solid rgba(123,108,255,.15); background: rgba(123,108,255,.04); color: inherit; }
+.mj-footer-inner { width: min(1120px, 100%); margin: 0 auto; }
+.mj-footer-grid { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 1.75rem; }
+.mj-footer-brand strong { font-size: 1.1rem; }
+.mj-footer-brand p { color: #64748b; font-size: 0.92rem; margin-top: 0.5rem; max-width: 280px; line-height: 1.55; }
+.mj-footer-col h4 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: #64748b; margin-bottom: 0.75rem; font-weight: 600; }
+.mj-footer-col a { display: block; color: inherit; font-size: 0.95rem; margin-bottom: 0.4rem; opacity: 0.88; text-decoration: none; }
+.mj-footer-col a:hover { opacity: 1; color: #7b6cff; }
+.mj-footer-note { margin-top: 1.25rem; font-size: 0.88rem; color: #64748b; max-width: 720px; line-height: 1.5; }
+.mj-footer-bottom { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid rgba(100,116,139,.2); display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: space-between; color: #64748b; font-size: 0.88rem; }
+@media (max-width: 860px) { .mj-footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .mj-footer-grid { grid-template-columns: 1fr; } }
+
+</style>
+
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#7b6cff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <title>About MyJournal+ — Private Journaling on Every Device</title>
+  <meta name="description" content="MyJournal+ is a private digital journaling platform. Free for life on web, Android and Windows, with optional Premium. Built under Celma Tech Foundation.">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <meta name="author" content="Kelvin Manthalu">
+  <link rel="canonical" href="https://myjournalplus.com/about">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://myjournalplus.com/about">
+  <meta property="og:title" content="About MyJournal+ — Private Digital Journaling on Web, Android & Windows">
+  <meta property="og:description" content="MyJournal+ is a private digital journaling platform. Free for life on web, Android and Windows, with optional Premium. Built under Celma Tech Foundation.">
+  <meta property="og:image" content="https://myjournalplus.com/logo.png">
+  <meta property="og:site_name" content="MyJournal+">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About MyJournal+ — Private Digital Journaling on Web, Android & Windows">
+  <meta name="twitter:description" content="MyJournal+ is a private digital journaling platform. Free for life on web, Android and Windows, with optional Premium. Built under Celma Tech Foundation.">
+  <meta name="twitter:image" content="https://myjournalplus.com/logo.png">
+
+<!-- MyJournal+ SEO JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://myjournalplus.com/about",
+      "name": "About MyJournal+ — Private Digital Journaling on Web, Android & Windows",
+      "description": "MyJournal+ is a private digital journaling platform. Free for life on web, Android and Windows, with optional Premium. Built under Celma Tech Foundation.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "MyJournal+",
+        "url": "https://myjournalplus.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "MyJournal+",
+          "item": "https://myjournalplus.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://myjournalplus.com/about"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- /MyJournal+ SEO JSON-LD -->
+</head>
+
+<body class="page-about">
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-KT6GJ8Z3"
+            height="0"
+            width="0"
+            style="display:none;visibility:hidden">
+        </iframe>
+    </noscript>
+
+    <main class="about-page">
+
+        <div class="about-wrapper">
+
+            <!-- =========================
+                 HERO
+            ========================== -->
+
+            <header class="about-hero">
+
+                <span class="about-badge">
+                    ✦ About MyJournal+
+                </span>
+
+                <h1 class="about-logo">
+                    MyJournal+
+                </h1>
+
+                <p class="about-tagline">
+                    Your life, documented. Your memories, preserved —
+                    free for life on web, Android and Windows.
+                </p>
+
+            </header>
+
+
+            <!-- =========================
+                 MAIN CONTENT
+            ========================== -->
+
+            <article class="about-card">
+
+                <!-- INTRODUCTION -->
+                <section class="about-section">
+                    <span class="section-label">What MyJournal+ is</span>
+                    <h2>A private digital journaling platform for real life.</h2>
+                    <p>
+                        MyJournal+ is a digital journaling and personal documentation platform
+                        developed under Celma Tech Foundation. It helps people document their lives,
+                        maintain private digital diaries, record thoughts and experiences, track moods,
+                        organize memories and reflect on personal growth.
+                    </p>
+                    <br>
+                    <p>
+                        It is available across three platforms — <strong>web</strong>, <strong>Android</strong>
+                        and <strong>Windows</strong> — so you can access the same account and journal
+                        entries across the devices you already use.
+                    </p>
+                    <br>
+                    <p>
+                        MyJournal+ is designed as a serious, reliable, privacy-conscious journaling
+                        solution rather than an ordinary notes application.
+                    </p>
+                </section>
+
+                <!-- WHY IT EXISTS -->
+                <section class="about-section">
+                    <span class="section-label">Why it exists</span>
+                    <h2>Your life deserves a place to be documented.</h2>
+                    <p>
+                        Everyday experiences, quiet reflections and emotional patterns are easy to lose
+                        in the noise of daily life. MyJournal+ exists to give you a calm, private space
+                        to capture what matters — without forcing a subscription just to keep writing.
+                    </p>
+                    <br>
+                    <p>
+                        The philosophy is simple: personal documentation should remain accessible,
+                        cross-device and respectful of privacy. Optional Premium enhances the experience
+                        for people who want more customization and advanced tools; it is never required
+                        for ordinary journaling.
+                    </p>
+                </section>
+
+                <!-- PLATFORMS -->
+                <section class="about-section">
+                    <span class="section-label">Platforms</span>
+                    <h2>Web, Android and Windows.</h2>
+                    <div class="feature-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">🌐</div>
+                            <h3>Web Application</h3>
+                            <p>
+                                Use MyJournal+ directly at
+                                <a href="https://myjournalplus.com/">myjournalplus.com</a>.
+                                No install required. Works in modern browsers on phones, tablets and desktops.
+                            </p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">📱</div>
+                            <h3>Android Application</h3>
+                            <p>
+                                A dedicated Android experience for journaling on the go, with PIN lock,
+                                mood tracking and account sync. Official downloads only from the
+                                <a href="/updates">Updates &amp; Downloads</a> page.
+                            </p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">💻</div>
+                            <h3>Windows Application</h3>
+                            <p>
+                                A native Windows experience for focused writing sessions, using the same
+                                account and synchronization as the web and Android apps.
+                            </p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⬇️</div>
+                            <h3>Progressive Web App</h3>
+                            <p>
+                                Where your browser supports it, you can install MyJournal+ as a PWA.
+                                This is an install option for the web application — not a substitute for
+                                the dedicated Android or Windows apps.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- FREE + PREMIUM -->
+                <section class="about-section">
+                    <span class="section-label">Access</span>
+                    <h2>Free for life. Premium is optional.</h2>
+                    <p>
+                        <strong>Enjoy MyJournal+ free for life.</strong> No mandatory subscription is
+                        required to continue journaling.
+                    </p>
+                    <br>
+                    <p>The free plan includes:</p>
+                    <ul style="margin:12px 0 16px 20px; line-height:1.75;">
+                        <li>Unlimited journal entries</li>
+                        <li>PIN lock</li>
+                        <li>Standard text formatting tools</li>
+                        <li>Cross-device access using the same account</li>
+                        <li>Journal synchronization across supported platforms</li>
+                        <li>Private journal entries and secure account access</li>
+                        <li>AI-assisted insights subject to free usage limits</li>
+                    </ul>
+                    <p>
+                        <strong>Optional Premium</strong> unlocks additional themes and customization,
+                        Devices Viewer, unlimited AI Insights (subject to fair-use protections),
+                        advanced formatting tools and priority support. Premium enhances the experience;
+                        it is not required for ordinary journaling.
+                    </p>
+                    <br>
+                    <p>
+                        Payments are processed securely through PayChangu (TNM Mpamba, Airtel Money, cards and bank methods) or PayPal, based on location and preference. Premium activates after successful
+                        server-side verification.
+                    </p>
+                </section>
+
+                <!-- FEATURES -->
+                <section class="about-section">
+                    <span class="section-label">Capabilities</span>
+                    <h2>Built for personal documentation.</h2>
+                    <div class="feature-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">✍</div>
+                            <h3>Private journaling</h3>
+                            <p>Capture daily experiences, reflections and memories in a private digital diary.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🌡</div>
+                            <h3>Mood tracking</h3>
+                            <p>Record emotional patterns over time to better understand your days and growth.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🔒</div>
+                            <h3>PIN lock</h3>
+                            <p>Add an extra layer of protection on supported devices for quick, private access.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">✨</div>
+                            <h3>AI-assisted insights</h3>
+                            <p>Optional insights drawn from your own entries. Free usage is limited; Premium unlocks higher limits under fair-use rules.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🔄</div>
+                            <h3>Cross-device sync</h3>
+                            <p>Sign in with the same account on web, Android and Windows to continue where you left off.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🎨</div>
+                            <h3>Themes &amp; formatting</h3>
+                            <p>Standard formatting on the free plan; Premium adds advanced tools and extra themes.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- PRIVACY -->
+                <section class="about-section">
+                    <span class="section-label">Privacy</span>
+                    <h2>Your journal is private.</h2>
+                    <p>
+                        Journal entries are private to your account and are not publicly indexed.
+                        Authentication, synchronization and optional AI-assisted features involve
+                        processing of user content as described in the
+                        <a href="/privacy">Privacy Policy</a>. We do not sell journal content.
+                    </p>
+                    <br>
+                    <p>
+                        For the full picture of data collection, AI processing, payments and your rights,
+                        please read the Privacy Policy. Support and privacy requests:
+                        <a href="mailto:support@myjournalplus.com">support@myjournalplus.com</a>.
+                    </p>
+                </section>
+
+                <!-- REFERRAL -->
+                <section class="about-section">
+                    <span class="section-label" id="referral">Referral</span>
+                    <h2>Share MyJournal+ and unlock Premium time.</h2>
+                    <p>
+                        Invite friends with your personal referral URL (available in Settings after you sign in).
+                        When 10 genuine users become retaining users through your link, you can unlock
+                        one month of Premium. Only genuine, qualifying referrals count. Self-referrals
+                        and fraudulent activity are rejected. Rewards are verified and applied server-side.
+                    </p>
+                </section>
+
+                <!-- TEAM -->
+                <section class="about-section">
+                    <span class="section-label">Developer</span>
+                    <h2> under Celma Tech Foundation.</h2>
+                    <p>
+                        MyJournal+ is developed by <strong>Kelvin Manthalu</strong> under
+                        <strong>Celma Tech Foundation</strong>, with a focus on privacy, clarity,
+                        multi-platform access and continuous improvement.
+                    </p>
+                </section>
+
+                <!-- SUPPORT -->
+                <section class="about-section">
+                    <span class="section-label">Support</span>
+                    <h2>We're here to help.</h2>
+                    <p>
+                        Questions, feedback, bug reports and privacy requests are welcome.
+                    </p>
+                    <div class="contact-panel">
+                        <div>
+                            <strong>Contact &amp; Support</strong>
+                            <p>Email for support, security and data requests.</p>
+                        </div>
+                        <a class="contact-email" href="mailto:support@myjournalplus.com">
+                            support@myjournalplus.com
+                        </a>
+                    </div>
+                </section>
+
+                <!-- ACTIONS -->
+                <div class="about-actions">
+                    <a href="/" class="about-btn about-btn-primary">
+                        ← Back to Home
+                    </a>
+                    <a href="/updates" class="about-btn about-btn-secondary">
+                        Updates &amp; Downloads
+                    </a>
+                    <a href="/signup" class="about-btn about-btn-secondary">
+                        Start Journaling Free
+                    </a>
+                </div>
+
+            </article>
+
+
+            
+<footer class="mj-site-footer">
+  <div class="mj-footer-inner">
+    <div class="mj-footer-grid">
+      <div class="mj-footer-brand">
+        <strong>MyJournal+</strong>
+        <p>Your personal digital journaling platform for documenting life, preserving memories and understanding personal growth.</p>
+      </div>
+      <div class="mj-footer-col">
+        <h4>Explore</h4>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/updates">Updates &amp; Downloads</a>
+        <a href="/#features">Features</a>
+      </div>
+      <div class="mj-footer-col">
+        <h4>Platforms</h4>
+        <a href="https://myjournalplus.com/">Web Application</a>
+        <a href="/updates#android">Android Application</a>
+        <a href="/updates#windows">Windows Application</a>
+        <a href="/updates#pwa">Install as PWA</a>
+      </div>
+      <div class="mj-footer-col">
+        <h4>Legal &amp; Support</h4>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
+        <a href="mailto:support@myjournalplus.com">support@myjournalplus.com</a>
+      </div>
+    </div>
+    <p class="mj-footer-note">Download MyJournal+ for Android and Windows from our official Updates &amp; Downloads page. You can also access MyJournal+ directly through the web application and install it as a PWA.</p>
+    <div class="mj-footer-bottom">
+      <span>© <span class="auto-year">2026</span> MyJournal+ · Celma Tech Foundation</span>
+      
+    </div>
+  </div>
+</footer>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- Main JavaScript -->
+    <script src="js/subscription-config.js"></script>
+    <script src="main.js"></script>
+
+
+<script src="/pwa-install.js" defer></script>
+  <script src="js/auto-year.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script src="/theme-bootstrap.js"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MyJournal+ — Edit Entry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+<!-- ===== FAVICON & ICONS ===== -->
+
+<!-- Primary Favicon (SVG - Modern browsers) -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260525" />
+
+<!-- PNG Fallback (96x96 - Good for most uses) -->
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=20260525" />
+
+<!-- Legacy ICO Fallback (Very old browsers) -->
+<link rel="shortcut icon" href="/favicon.ico?v=20260525" />
+
+<!-- Apple iOS Home Screen -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20260525" />
+<meta name="apple-mobile-web-app-title" content="MyJournal+" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+<!-- PWA Manifest -->
+
+<!-- Theme Color (Browser Address Bar) -->
+<meta name="theme-color" content="#7b6cff" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7PCCRP91YV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7PCCRP91YV');
+  </script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KT6GJ8Z3');</script>
+<!-- End Google Tag Manager -->
+  <script src="/lock-check.js" defer></script>
+<script>
+(function(){try{var g=localStorage.getItem('mj_theme_active');if(!g)return;var p=JSON.parse(g);var t=p.theme||'default',b=p.bgStyle||'gradient';
+document.documentElement.dataset.mjTheme=t;document.documentElement.dataset.mjBg=b;
+var css='body.theme-ready{}';
+// apply classes as soon as body exists
+function apply(){var body=document.body;if(!body)return;['theme-midnight','theme-sunset','theme-forest','theme-rose','theme-ocean','theme-aurora','theme-ember','theme-lavender','theme-slate','bg-style-gradient','bg-style-mesh','bg-style-solid','bg-style-waves','bg-style-noir'].forEach(function(c){body.classList.remove(c)});if(t&&t!=='default')body.classList.add('theme-'+t);body.classList.add('bg-style-'+b);}
+if(document.body)apply();else document.addEventListener('DOMContentLoaded',apply);
+}catch(e){}})();
+</script>
+
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#7b6cff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://myjournalplus.com/edit">
+</head>
+<body>
+  <header class="app-header glass">
+    <div class="header-left">
+      <h1 class="logo-title">MyJournal+</h1>
+      <p class="site-desc small">Write and format your entry</p>
+    </div>
+    <div class="header-right editor-header-actions">
+      <a href="home" class="btn editor-nav-btn">Back</a>
+ <button id="save-entry" class="btn primary editor-save-btn">Save</button>
+    </div>
+  </header>
+
+  <main class="editor-page glass" role="main">
+
+    <!-- Top toolbar row: Themes + AI + Tags + Premium CTA -->
+    <div class="editor-top-row">
+      <div class="editor-theme-actions">
+        <button id="theme-toggle" class="btn small" title="Themes">Apply 🎨 Themes</button>
+        <div id="theme-palette" class="theme-selection-panel" style="display:none"></div>
+      </div>
+
+    </div>
+ <input id="entry-title" class="editor-title" placeholder="Title" aria-label="Entry title" />
+    <div class="editor-toolbar" role="toolbar" aria-label="Formatting toolbar">
+      <!-- History -->
+      <div class="tool-group">
+        <button data-cmd="undo" title="Undo" aria-label="Undo">↶</button>
+        <button data-cmd="redo" title="Redo" aria-label="Redo">↷</button>
+      </div>
+
+      <!-- Block formats -->
+      <div class="tool-group">
+        <select id="block-format" title="Paragraph format" aria-label="Block format">
+          <option value="P">Body</option>
+          <option value="H1">Heading 1</option>
+          <option value="H2">Heading 2</option>
+          <option value="H3">Heading 3</option>
+          <option value="H4">Heading 4</option>
+        </select>
+      </div>
+
+      <!-- Inline styles -->
+      <div class="tool-group">
+        <button data-cmd="bold" title="Bold (Ctrl+B)" aria-label="Bold"><b>B</b></button>
+        <button data-cmd="italic" title="Italic (Ctrl+I)" aria-label="Italic"><i>I</i></button>
+        <button data-cmd="underline" title="Underline (Ctrl+U)" aria-label="Underline"><u>U</u></button>
+        <button data-cmd="strikeThrough" title="Strikethrough" aria-label="Strikethrough"><s>S</s></button>
+      </div>
+
+      <!-- Lists + indent -->
+      <div class="tool-group">
+        <button data-cmd="insertUnorderedList" title="Bulleted list" aria-label="Bulleted list">•</button>
+        <button id="ordered-list-btn" title="Numbered list" aria-label="Numbered list">1.</button>
+        <button id="lettered-list-btn" title="Lettered list (a, b, c)" aria-label="Lettered list">a.</button>
+        <button data-cmd="outdent" title="Decrease indent" aria-label="Outdent">◀</button>
+        <button data-cmd="indent" title="Increase indent" aria-label="Indent">▶</button>
+      </div>
+
+      <!-- Alignment -->
+      <div class="tool-group">
+        <button data-cmd="justifyLeft" title="Align left" aria-label="Align left">⬅</button>
+        <button data-cmd="justifyCenter" title="Align center" aria-label="Align center">☰</button>
+        <button data-cmd="justifyRight" title="Align right" aria-label="Align right">➡</button>
+      </div>
+
+      <!-- Colors & size (premium) -->
+      <div class="tool-group">
+        <label class="tool-label" for="color-picker" title="Text colour">A</label>
+        <input id="color-picker" type="color" title="Text colour" value="#1a1a1a" aria-label="Text colour" />
+        <label class="tool-label" for="highlight-picker" title="Highlight">🖍</label>
+        <input id="highlight-picker" type="color" title="Highlight colour" value="#fff59d" aria-label="Highlight colour" />
+    
+      </div>
+    </div>
+
+    <div id="entry-content" class="entry-editor" contenteditable="true" spellcheck="true" aria-label="Entry content" data-placeholder="Write your thoughts here..."></div>
+    <div id="word-count-display" class="word-count-display" aria-live="polite">Words: 0</div>
+  </main>
+
+  <footer class="editor-footer">
+    
+    <div class="app-footer">© <span class="auto-year">2026</span> MyJournal+ · Celma Tech</div>
+  </footer>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KT6GJ8Z3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+  <!-- Firebase (compat) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-messaging-compat.js"></script>
+
+  <!-- main.js contains the premium modal, editor logic, and save handlers -->
+  <script src="js/subscription-config.js"></script>
+  <script src="main.js"></script>
+  <script src="js/auto-year.js" defer></script>
+  <script src="/pwa-install.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+# MyJournal+ crawler policy
+# Canonical domain: https://myjournalplus.com/
+
+User-agent: *
+Allow: /
+
+# Public documentation for AI / LLM systems
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+# Private / authenticated application areas — keep out of search indexes
+Disallow: /home
+Disallow: /edit
+Disallow: /preview
+Disallow: /mood
+Disallow: /ai-insights
+Disallow: /settings
+Disallow: /pin
+Disallow: /dashboard
+Disallow: /account/
+Disallow: /private/
+Disallow: /admin
+Disallow: /marketer
+Disallow: /specialist
+Disallow: /api/
+Disallow: /config/
+Disallow: /payment
+Disallow: /confirm
+Disallow: /login
+Disallow: /reset-password
+Disallow: /auth/
+
+# Sitemap
+Sitemap: https://myjournalplus.com/sitemap.xml
