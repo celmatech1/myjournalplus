@@ -13,16 +13,16 @@
   'use strict';
 
   const PLACEHOLDER = {
-    ANDROID: 'https://github.com/celmatec/myjournalplusrelease/releases/download/v1.0.7/app-release-android.apk',
-    WINDOWS: 'https://github.com/celmatec/myjournalplusrelease/releases/download/v1.0.7/app-release-win.exe'
+    ANDROID: 'https://github.com/celmatec/myjournalplusrelease/releases/download/v1.0.5/app-release.apk',
+    WINDOWS: ''
   };
 
   const config = {
     // ---- Android ----
     ANDROID_RELEASE_URL: PLACEHOLDER.ANDROID,
-    ANDROID_VERSION: '[ANDROID_VERSION]',
-    ANDROID_RELEASE_DATE: '[ANDROID_RELEASE_DATE]',
-    ANDROID_SIZE: '[ANDROID_SIZE]',
+    ANDROID_VERSION: '1.0.5',
+    ANDROID_RELEASE_DATE: '21 October 2026,
+    ANDROID_SIZE: '21 MB',
     ANDROID_MIN_OS: 'Android 8.0+',
     ANDROID_NOTES: 'Latest Android build with journaling, mood tracking, PIN lock and cross-device sync.',
 
