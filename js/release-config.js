@@ -14,7 +14,7 @@
 
   const PLACEHOLDER = {
     ANDROID: 'https://github.com/celmatec/myjournalplusrelease/releases/download/v1.0.7/app-release.apk',
-    WINDOWS: '[]'
+    WINDOWS: 'https://github.com/celmatec/myjournalplusweb/releases/download/v1.0.7/app-release-windows.exe'
   };
 
   const config = {
@@ -28,9 +28,9 @@
 
     // ---- Windows ----
     WINDOWS_RELEASE_URL: PLACEHOLDER.WINDOWS,
-    WINDOWS_VERSION: '[WINDOWS_VERSION]',
-    WINDOWS_RELEASE_DATE: '[WINDOWS_RELEASE_DATE]',
-    WINDOWS_SIZE: '[WINDOWS_SIZE]',
+    WINDOWS_VERSION: '1.0.7',
+    WINDOWS_RELEASE_DATE: '22 December, 2026',
+    WINDOWS_SIZE: '124 MB',
     WINDOWS_REQUIREMENTS: 'Windows 10 or later (x64)',
     WINDOWS_NOTES: 'Native Windows installer for MyJournal+. Full journaling experience with local convenience and account sync.',
 
